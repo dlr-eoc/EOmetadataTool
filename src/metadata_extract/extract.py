@@ -244,11 +244,11 @@ class MetafileReaders:
         else:
             metafiles = glob.glob(os.path.join(scenefolder, metafile), recursive=True)
             if len(metafiles) == 0:
-                logging.warn("Metafile %s could not be found" % metafile)
+                log.warning("Metafile %s could not be found" % metafile)
                 return None
             else:
                 metafile = metafiles[0]
-                logging.debug("metadata file found in DIR: %s", metafile)
+                log.debug("metadata file found in DIR: %s", metafile)
         metafile = open(metafile, "r")
         return metafile
 
